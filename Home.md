@@ -21,4 +21,4 @@ WASD/Arrow - Movement
 Space - Fire
 
 ## Gallery
-[[Screenshots/Screenshot 1.png]]
+[["/Screenshots/Screenshot 1.png"]]
